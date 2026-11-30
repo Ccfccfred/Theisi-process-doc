@@ -2,52 +2,54 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My First Webpage</title>
-    <style>
-        body {
-  background-color: #e4e8ec;
-  font-family: Verdana, Arial, sans-serif;
-  font-size: 12px;
-  color: #222222;
-  margin: 0;
-}
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>File Manager</title>
 
-.page-wrapper {
-  width: 960px;
-  margin: 15px auto;
-  background: #ffffff;
-  border: 1px solid #b8c2cc;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
-}
-
-.nav-bar {
-  background: linear-gradient(to bottom, #2b6cb0 0%, #1a365d 100%);
-  border-top: 1px solid #63b3ed;
-  border-bottom: 2px solid #0f2942;
-  padding: 6px 12px;
-  color: #ffffff;
-  font-weight: bold;
-}
-
-.report-card {
-  border-bottom: 1px dotted #cccccc;
-  padding: 10px 0;
-}
-
-.report-card h2 {
-  font-family: Arial, Helvetica, sans-serif;
-  font-size: 15px;
-  color: #004499;
-  margin: 0 0 4px 0;
-}
-    </style>
+  <link rel="stylesheet" href="style2.css">
+  <script src="script.js" defer></script>
 </head>
 
 <body>
-    <h1>Hello, World!</h1>
-    <p>This is my first paragraph of HTML.</p>
+
+  <div id="mydiv" class="window">
+
+    <div id="mydivheader" class="title-bar">
+      <span>File Manager - C:\Fear Experiments</span>
+    </div>
+
+    <div class="file-tree">
+      <details open>
+        <summary>📁 C:\Experiments</summary>
+
+        <ul>
+          <li>
+            <details open>
+              <summary>📁 images</summary>
+              <ul>
+                <li>📄 <a href="images/logo.gif">logo.gif</a></li>
+                <li>📄 <a href="images/under_construction.gif">under_construction.gif</a></li>
+              </ul>
+            </details>
+          </li>
+
+          <li>
+            <details>
+              <summary>📁 secret_folder</summary>
+              <ul>
+                <li>📄 <a href="#">passwords.txt</a></li>
+              </ul>
+            </details>
+          </li>
+
+          <li>📄 <a href="index.html">index.html</a></li>
+          <li>📄 <a href="about.html">about.html</a></li>
+        </ul>
+
+      </details>
+    </div>
+
+  </div>
 
 </body>
 

@@ -1,0 +1,68 @@
+body {
+    background-image:url("images/windows-xp-background.jpg");
+    background-size: cover;
+   
+    background-repeat: no-repeat;
+    font-family: "Courier New", Courier, monospace;
+    font-size: 14px;
+    margin: 0;
+    overflow: hidden;
+}
+
+.window {
+    position: absolute;
+    top: 50px;
+    left: 50px;
+    width: 400px;
+
+    background-color: #c0c0c0;
+
+    border-top: 2px solid #ffffff;
+    border-left: 2px solid #ffffff;
+    border-right: 2px solid #404040;
+    border-bottom: 2px solid #404040;
+
+    padding: 3px;
+}
+
+.title-bar {
+    background-color: #000080;
+    color: white;
+    font-weight: bold;
+    padding: 4px 6px;
+    cursor: move;
+    user-select: none;
+}
+
+.file-tree {
+    background-color: white;
+
+    border-top: 2px solid #404040;
+    border-left: 2px solid #404040;
+    border-right: 2px solid #ffffff;
+    border-bottom: 2px solid #ffffff;
+
+    padding: 10px;
+}
+
+ul {
+    list-style-type: none;
+    padding-left: 20px;
+    margin: 4px 0;
+    border-left: 1px dotted #808080;
+}
+
+summary {
+    cursor: pointer;
+    user-select: none;
+}
+
+a {
+    color: #0000ee;
+    text-decoration: none;
+}
+
+a:hover {
+    background-color: #000080;
+    color: white;
+}
