@@ -47,3 +47,21 @@ function dragElement(elmnt) {
         document.onmousemove = null;
     }
 }
+
+const gate = document.getElementById('fullscreen-gate');
+const content = document.getElementById('site-content');
+const btn = document.getElementById('enter-fs-btn');
+
+btn.addEventListener('click', async () => {
+    try {
+        await document.documentElement.requestFullscreen();
+    } catch (err) {
+        console.error('Fullscreen request failed:', err);
+    }
+});
+
+document.addEventListener('fullscreenchange', () => {
+    const isFullscreen = Boolean(document.fullscreenElement);
+    content.hidden = !isFullscreen;
+    gate.hidden = isFullscreen;
+});

@@ -11,46 +11,71 @@
 </head>
 
 <body>
-
-  <div id="mydiv" class="window">
-
-    <div id="mydivheader" class="title-bar">
-      <span>File Manager - C:\Fear Experiments</span>
-    </div>
-
-    <div class="file-tree">
-      <details open>
-        <summary>📁 C:\Experiments</summary>
-
-        <ul>
-          <li>
-            <details open>
-              <summary>📁 images</summary>
-              <ul>
-                <li>📄 <a href="images/logo.gif">logo.gif</a></li>
-                <li>📄 <a href="images/under_construction.gif">under_construction.gif</a></li>
-              </ul>
-            </details>
-          </li>
-
-          <li>
-            <details>
-              <summary>📁 secret_folder</summary>
-              <ul>
-                <li>📄 <a href="#">passwords.txt</a></li>
-              </ul>
-            </details>
-          </li>
-
-          <li>📄 <a href="index.html">index.html</a></li>
-          <li>📄 <a href="about.html">about.html</a></li>
-        </ul>
-
-      </details>
-    </div>
-
+  <div id="fullscreen-gate" class="lockoutwindow"  fixed; " >
+    <p>System too updated please downgrade software</p>
+    <button id="enter-fs-btn" style="position:absolute; left: 35%;">Downgrade</button>
   </div>
+  
+  <main id="site-content" hidden class="background">
+    <!-- Your website content -->
 
+    <div id="mydiv" class="window">
+
+      <div id="mydivheader" class="title-bar">
+        <span>File Manager - C:\Fear Experiments</span>
+      </div>
+
+      <div class="file-tree">
+        <details open>
+          <summary>📁 C:\Experiments</summary>
+
+          <ul>
+            <li>
+              <details open>
+                <summary>📁 Experiment 1</summary>
+                <ul>
+                  <li>📄 <button> </button><a href="fear-book.html">Fear-book-compilation.pdf</a></li>
+                  <li>📄 <a href="images-for-book">Images-for-book</a></li>
+                </ul>
+              </details>
+            </li>
+
+            <li>
+              <details>
+                <summary>📁 experiment 2</summary>
+                <ul>
+                  <li>📄 <a href="#">passwords.txt</a></li>
+                </ul>
+              </details>
+            </li>
+            <li>
+              <details>
+                <summary>📁 experiment 3</summary>
+                <ul>
+                  <li>📄 <a href="#">passwords.txt</a></li>
+                </ul>
+              </details>
+            </li>
+
+            <li>
+              <details>
+                <summary>📁 experiment 4</summary>
+                <ul>
+                  <li>📄 <a href="#">passwords.txt</a></li>
+                </ul>
+              </details>
+            </li>
+            <li>📄 <a href="index.html">index.html</a></li>
+            <li>📄 <a href="about.html">about.html</a></li>
+          </ul>
+
+        </details>
+      </div>
+
+    </div>
+
+  </main>
+    
 </body>
 
 </html>
