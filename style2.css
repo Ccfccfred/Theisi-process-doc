@@ -26,22 +26,6 @@ html {
     padding: 3px;
 }
 
-.lockoutwindow{
-    position:absolute;
-        top: 40%;
-        left: 35%;
-        width: 370px;
-        height: 75px;
-    
-        background-color: #c0c0c0;
-    
-        border-top: 2px solid #ffffff;
-        border-left: 2px solid #ffffff;
-        border-right: 2px solid #404040;
-        border-bottom: 2px solid #404040;
-    
-        padding: 3px;
-}
 
 .title-bar {
     background-color: #000080;

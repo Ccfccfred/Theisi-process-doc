@@ -4,78 +4,79 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>File Manager</title>
-
-  <link rel="stylesheet" href="style2.css">
-  <script src="script.js" defer></script>
+  <title>ARCHIVE_09 // RECOVERED_FILES</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-  <div id="fullscreen-gate" class="lockoutwindow"  fixed; " >
-    <p>System too updated please downgrade software</p>
-    <button id="enter-fs-btn" style="position:absolute;  left: 35%;">Downgrade</button>
-  </div>
-  
-  <main id="site-content" hidden class="background">
-    <!-- Your website content -->
+  <div class="crt-overlay"></div>
 
-    <div id="mydiv" class="window">
+  <header>
+    <span>SYS.RECOVERY.TOOL v2.4</span>
+    <span class="corrupted">STATUS: CORRUPTED SECTOR FOUND</span>
+  </header>
 
-      <div id="mydivheader" class="title-bar">
-        <span>File Manager - C:\Fear Experiments</span>
-      </div>
+  <main class="terminal-grid">
 
-      <div class="file-tree">
+    <aside class="file-tree">
+      <h3>/ROOT/RECOVERED/</h3>
+
+      <details open>
+        <summary>C:\Experiments</summary>
+
         <details open>
-          <summary>📁 C:\Experiments</summary>
-
+          <summary>Experiment_01</summary>
           <ul>
-            <li>
-              <details open>
-                <summary>📁 Experiment 1</summary>
-                <ul>
-                  <li>📄 <button> </button><a href="fear-book.html">Fear-book-compilation.pdf</a></li>
-                  <li>📄 <a href="images-for-book">Images-for-book</a></li>
-                </ul>
-              </details>
-            </li>
-
-            <li>
-              <details>
-                <summary>📁 experiment 2</summary>
-                <ul>
-                  <li>📄 <a href="#">passwords.txt</a></li>
-                </ul>
-              </details>
-            </li>
-            <li>
-              <details>
-                <summary>📁 experiment 3</summary>
-                <ul>
-                  <li>📄 <a href="#">passwords.txt</a></li>
-                </ul>
-              </details>
-            </li>
-
-            <li>
-              <details>
-                <summary>📁 experiment 4</summary>
-                <ul>
-                  <li>📄 <a href="#">passwords.txt</a></li>
-                </ul>
-              </details>
-            </li>
-            <li>📄 <a href="index.html">index.html</a></li>
-            <li>📄 <a href="about.html">about.html</a></li>
+            <li>🖼 <a href="fear-book.html">Fear-Book-Compilation.pdf</a></li>
+            <li>🖼 <a href="images-for-book.html">Images-For-Book</a></li>
           </ul>
-
         </details>
+
+        <details>
+          <summary>Experiment_02</summary>
+          <ul>
+            <li>🖼 <a href="#">passwords.txt</a></li>
+          </ul>
+        </details>
+
+        <details>
+          <summary class="corrupted">Experiment_03</summary>
+          <ul>
+            <li class="corrupted"> 🖼 audio_log.wav</li>
+          </ul>
+        </details>
+
+        <details>
+          <summary class="corrupted">Experiment_04</summary>
+          <ul>
+            <li class="corrupted">🖼 subject_report.txt</li>
+          </ul>
+        </details>
+      </details>
+
+    </aside>
+
+    <section class="viewer">
+      <div class="viewer-header">
+        SELECT A FILE TO INSPECT
       </div>
 
-    </div>
+      <div class="viewer-body">
+        > Archive recovered successfully...
+        <br>
+        > 4 directories found.
+        <br>
+        > Data integrity: 57%
+        <br><br>
+        > LAST ACCESS: 14/08/2009
+        > USER: ████████
+        > WARNING: 2 FILES FAILED CHECKSUM
+        > RECOVERY LOG ATTACHED
+        <p class="blink">Awaiting user input...</p>
+      </div>
+    </section>
 
   </main>
-    
 </body>
 
 </html>

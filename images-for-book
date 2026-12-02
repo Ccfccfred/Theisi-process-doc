@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ARCHIVE_09 // RECOVERED_FILES</title>
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+  <div class="crt-overlay"></div>
+
+  <header>
+    <span>SYS.RECOVERY.TOOL v2.4</span>
+    <span class="corrupted">STATUS: CORRUPTED SECTOR FOUND</span>
+  </header>
+
+  <main class="terminal-grid">
+
+    <aside class="file-tree">
+      <h3>/ROOT/RECOVERED/</h3>
+
+      <details open>
+        <summary>C:\Experiments</summary>
+
+        <details open>
+          <summary>Experiment_01</summary>
+          <ul>
+            <li>🖼 <a href="fear-book.html">Fear-Book-Compilation.pdf</a></li>
+            <li>🖼 <a href="images-for-book">Images-For-Book</a></li>
+          </ul>
+        </details>
+
+        <details>
+          <summary>Experiment_02</summary>
+          <ul>
+            <li>🖼 <a href="#">passwords.txt</a></li>
+          </ul>
+        </details>
+
+        <details>
+          <summary class="corrupted">Experiment_03</summary>
+          <ul>
+            <li class="corrupted"> 🖼 audio_log.wav</li>
+          </ul>
+        </details>
+
+        <details>
+          <summary class="corrupted">Experiment_04</summary>
+          <ul>
+            <li class="corrupted">🖼 subject_report.txt</li>
+          </ul>
+        </details>
+      </details>
+
+    </aside>
+
+    <section class="viewer">
+      <div class="viewer-header">
+        SELECT A FILE TO INSPECT
+      </div>
+
+      <div class="viewer-body">
+        > Archive recovered successfully...
+        <br>
+        > 16 files found.
+        <br>
+        > Data integrity: 100%
+        <br><br>
+        > LAST ACCESS: 14/08/2009
+        > USER: ████████
+        > RECOVERY LOG ATTACHED
+        >
+
+        ><details open>
+            <summary>Recovered files</summary>
+        
+            <details open>
+                <summary>Project-book</summary>
+                <ul>
+                    <details closed>
+                        <summary>version 1</summary>
+                        <li> 
+                            <iframe src="Phobia book/Phobia book v1.pdf" title="Document preview" class="pdf-viewer">
+                            </iframe>
+                        </li>
+                    </details>
+                    <details closed>
+                        <summary class="corrupted">version 2</summary>
+                        <li>
+                            <iframe src="Phobia book/Phobia book v2.pdf" title="Document preview" class="pdf-viewer">
+                            </iframe>
+                        </li>
+                    </details>
+                    <details closed>
+                        <summary>version 3</summary>
+                        <li>
+                            <iframe src="Phobia book/Phobia book v3.pdf" title="Document preview" class="pdf-viewer">
+                            </iframe>
+                        </li>
+                    </details>
+                    <details closed>
+                        <summary class="corrupted">version 4</summary>
+                        <li>
+                            <iframe src="Phobia book/Phobia book v4.pdf" title="Document preview" class="pdf-viewer">
+                            </iframe>
+                        </li>
+                    </details>
+                    <details closed>
+                        <summary>version 5</summary>
+                        <li>
+                            <iframe src="Phobia book/Phobia book v5 content done no cover.pdf" title="Document preview" class="pdf-viewer">
+                            </iframe>
+                        </li>
+                    </details>
+                    <details closed>
+                        <summary class="corrupted">version 6</summary>
+                        <li>
+                            <iframe src="Phobia book/Phobia book v6.pdf" title="Document preview" class="pdf-viewer">
+                            </iframe>
+                        </li>
+                    </details>
+                    <details closed>
+                        <summary>version 7</summary>
+                        <li>
+                            <iframe src="Phobia book/Phobia book v7.pdf" title="Document preview" class="pdf-viewer">
+                            </iframe>
+                        </li>
+                    </details>
+                    <details closed>
+                        <summary>version 8</summary>
+                        <li>
+                            <iframe src="Phobia book/Phobia book v8.pdf" title="Document preview" class="pdf-viewer">
+                            </iframe>
+                        </li>
+                    </details>
+                    <details closed>
+                        <summary>version 9</summary>
+                        <li>
+                            <iframe src="Phobia book/Phobia book v9.pdf.pdf" title="Document preview" class="pdf-viewer">
+                            </iframe>
+                        </li>
+                    </details>
+                    <details closed>
+                        <summary>version 10</summary>
+                        <li>
+                            <iframe src="Phobia book/Phobia book v10.pdf" title="Document preview" class="pdf-viewer">
+                            </iframe>
+                        </li>
+                    </details>
+                </ul>
+            </details>
+        <p class="blink">Awaiting user input...</p>
+      </div>
+    </section>
+
+  </main>
+</body>
+
+</html>
