@@ -5,16 +5,95 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>ARCHIVE_09 // RECOVERED_FILES</title>
-  <link rel="stylesheet" href="style.css">
+
+  <link rel="stylesheet" href="style-fearbook.css">
+
   <style>
-   body {
-    margin: 0;
-    height: 100vh;
+.project-viewer {
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    align-items: start;
+}
+
+ .archive-panel {
+    border-right: 1px solid var(--dark-green);
+    padding: 10px;
+
+    position: sticky;
+    top: 0px;
+
+    height: calc(100vh - 60px);
+    overflow-y: auto;
+}
+
+    .archive-panel h2 {
+      margin-bottom: 20px;
+      color: #88ff88;
+      font-size: 1rem;
+      position: sticky
+    }
+
+    .version-btn {
+      width: 100%;
+      text-align: left;
+      margin-bottom: 10px;
+      padding: 10px;
+
+      background: transparent;
+      color: var(--green);
+
+      border: 1px solid var(--dark-green);
+
+      cursor: pointer;
+      font-family: inherit;
+      transition: 0.2s;
+      position: sticky
+    }
+
+    .version-btn:hover {
+      background: rgba(51, 255, 51, .08);
+      box-shadow: 0 0 5px var(--green);
+    }
+
+    .version-btn.active {
+      background: rgba(51, 255, 51, .15);
+      box-shadow: 0 0 10px var(--green);
+    }
+
+    .version-btn.corrupted {
+      color: #ff4444;
+    }
+
+.viewer-panel {
+    padding: 20px;
+}
+ .viewer-info {
+    margin-bottom: 15px;
+    padding-bottom: 15px;
+    border-bottom: 1px dashed var(--dark-green);
+}
+
+    .viewer-info h2 {
+      margin-bottom: 10px;
+    }
+
+#version-note {
+    white-space: normal;
+    line-height: 1.5;
+    overflow-wrap: break-word;
+}
+
+ .pdf-viewer {
+    width: 100%;
+    height: 50rem;
+    border: 1px solid var(--dark-green);
+    background: black;
 }
   </style>
 </head>
 
 <body>
+
   <div class="crt-overlay"></div>
 
   <header>
@@ -22,147 +101,150 @@
     <span class="corrupted">STATUS: CORRUPTED SECTOR FOUND</span>
   </header>
 
-  <main class="terminal-grid">
+  <section class="project-viewer">
 
-    <aside class="file-tree">
-      <h3>/ROOT/RECOVERED/</h3>
+    <div class="archive-panel">
 
-      <details open>
-        <summary>C:\Experiments</summary>
+      <h3>
+        <a href="index.html">/ROOT/RECOVERED/</a>
+      </h3>
 
-        <details open>
-          <summary>Experiment_01</summary>
-          <ul>
-            <li>🖼 <a href="fear-book.html">Fear-Book-Compilation.pdf</a></li>
-            <li>🖼 <a href="images-for-book.html">Images-For-Book</a></li>
-          </ul>
-        </details>
+      <h2>/PHOBIA_BOOK/ARCHIVES/</h2>
 
-        <details>
-          <summary>Experiment_02</summary>
-          <ul>
-            <li>🖼 <a href="#">passwords.txt</a></li>
-          </ul>
-        </details>
+      <button class="version-btn active" onclick="loadVersion('v1',
+                'NOTE: Initial start to the Phobia and fear book. Placed the beginnings of my research and laid out a grid I believe would work.',
+                'Phobia book/Phobia book v1.pdf',
+                this)">
+        VERSION_01
+      </button>
 
-        <details>
-          <summary class="corrupted">Experiment_03</summary>
-          <ul>
-            <li class="corrupted"> 🖼 audio_log.wav</li>
-          </ul>
-        </details>
+      <button class="version-btn corrupted" onclick="loadVersion('v2',
+                '[FILE CORRUPTED]',
+                'Phobia book/Phobia book v2.pdf',
+                this)">
+        VERSION_02
+      </button>
 
-        <details>
-          <summary class="corrupted">Experiment_04</summary>
-          <ul>
-            <li class="corrupted">🖼 subject_report.txt</li>
-          </ul>
-        </details>
-      </details>
+      <button class="version-btn" onclick="loadVersion('v3',
+                'NOTE: Placeholder images placed and worked on the template of the fear/phobia pages. Worked on font sizing for heading and body copy',
+                'Phobia book/Phobia book v3.pdf',
+                this)">
+        VERSION_03
+      </button>
 
-    </aside>
+      <button class="version-btn corrupted" onclick="loadVersion('v4',
+                '[FILE CORRUPTED]',
+                'Phobia book/Phobia book v4.pdf',
+                this)">
+        VERSION_04
+      </button>
 
-    <section class="viewer">
-      <div class="viewer-header">
-        SELECT A FILE TO INSPECT
+      <button class="version-btn" onclick="loadVersion('v5',
+                'NOTE: Made the content pages. Added the graphs and charts for the informative pages. Added the two innate fear pages, the five core fears, and added more phobia pages with their connection to their five core fears.',
+                'Phobia book/Phobia book v5 content done no cover.pdf',
+                this)">
+        VERSION_05
+      </button>
+
+      <button class="version-btn corrupted" onclick="loadVersion('v6',
+                '[FILE CORRUPTED]',
+                'Phobia book/Phobia book v6.pdf',
+                this)">
+        VERSION_06
+      </button>
+
+      <button class="version-btn" onclick="loadVersion('v7',
+                'NOTE: Initial title page has been created. Started to add background imagery for phobia pages that link to the phobia itself.',
+                'Phobia book/Phobia book v7.pdf',
+                this)">
+        VERSION_07
+      </button>
+
+      <button class="version-btn" onclick="loadVersion('v8',
+                'NOTE: Swapped out initial title page for an image of a park I was passing at night to provide more of a spooky vibe to the book. Added pages to introduce myself to the content of my book. Started to swap the phobia images with my self-testing images. Sort of realizing I cannot test most of the phobias in this book without nature being cooperative.',
+                'Phobia book/Phobia book v8.pdf',
+                this)">
+        VERSION_08
+      </button>
+
+      <button class="version-btn" onclick="loadVersion('v9',
+                'NOTE: Filled in more Phobia images with self-testing images. Finished adding my introduction along with an image-traced photo of myself so viewers can get a decent understanding of me. Added the “My Experience” part of the phobias, explaining my time testing the phobia on myself.',
+                'Phobia book/Phobia book v9.pdf',
+                this)">
+        VERSION_09
+      </button>
+
+      <button class="version-btn" onclick="loadVersion('v10',
+                'NOTE: Finalized everything for book publishing. Treated images so they are more closely colour-treated. Finished adding my experiences and swapped some phobias with ones I was able to test more easily.',
+                'Phobia book/Phobia book v10.pdf',
+                this)">
+        VERSION_10_FINAL
+      </button>
+
+    </div>
+
+    <div class="viewer-panel">
+
+      <div class="viewer-info">
+
+        <h2 id="version-title">
+          LOADING V1
+        </h2>
+
+        <p id="version-note">
+          > Initial start to the Phobia and fear book. Placed the beginnings of my research and laid out a grid I believe would
+          work.
+        </p>
+
       </div>
 
-      <div class="viewer-body">
-        > Archive recovered successfully...
-        <br>
-        > 16 files found.
-        <br>
-        > Data integrity: 89%
-        <br><br>
-        > LAST ACCESS: 14/08/2009
-        > USER: ████████
-        > WARNING: 4 FILES FAILED CHECKSUM
-        > RECOVERY LOG ATTACHED
-        >
+      <iframe id="pdf-frame" class="pdf-viewer" src="Phobia book/Phobia book v1.pdf">
+      </iframe>
 
-        ><details open>
-            <summary>Recovered files</summary>
-        
-            <details open>
-                <summary>Project-book</summary>
-                <ul>
-                    <details closed>
-                        <summary>version 1</summary>
-                        <li> 
-                            <iframe src="Phobia book/Phobia book v1.pdf" title="Document preview" class="pdf-viewer">
-                            </iframe>
-                        </li>
-                    </details>
-                    <details closed>
-                        <summary class="corrupted">version 2</summary>
-                        <li>
-                            <iframe src="Phobia book/Phobia book v2.pdf" title="Document preview" class="pdf-viewer">
-                            </iframe>
-                        </li>
-                    </details>
-                    <details closed>
-                        <summary>version 3</summary>
-                        <li>
-                            <iframe src="Phobia book/Phobia book v3.pdf" title="Document preview" class="pdf-viewer">
-                            </iframe>
-                        </li>
-                    </details>
-                    <details closed>
-                        <summary class="corrupted">version 4</summary>
-                        <li>
-                            <iframe src="Phobia book/Phobia book v4.pdf" title="Document preview" class="pdf-viewer">
-                            </iframe>
-                        </li>
-                    </details>
-                    <details closed>
-                        <summary>version 5</summary>
-                        <li>
-                            <iframe src="Phobia book/Phobia book v5 content done no cover.pdf" title="Document preview" class="pdf-viewer">
-                            </iframe>
-                        </li>
-                    </details>
-                    <details closed>
-                        <summary class="corrupted">version 6</summary>
-                        <li>
-                            <iframe src="Phobia book/Phobia book v6.pdf" title="Document preview" class="pdf-viewer">
-                            </iframe>
-                        </li>
-                    </details>
-                    <details closed>
-                        <summary>version 7</summary>
-                        <li>
-                            <iframe src="Phobia book/Phobia book v7.pdf" title="Document preview" class="pdf-viewer">
-                            </iframe>
-                        </li>
-                    </details>
-                    <details closed>
-                        <summary>version 8</summary>
-                        <li>
-                            <iframe src="Phobia book/Phobia book v8.pdf" title="Document preview" class="pdf-viewer">
-                            </iframe>
-                        </li>
-                    </details>
-                    <details closed>
-                        <summary>version 9</summary>
-                        <li>
-                            <iframe src="Phobia book/Phobia book v9.pdf.pdf" title="Document preview" class="pdf-viewer">
-                            </iframe>
-                        </li>
-                    </details>
-                    <details closed>
-                        <summary>version 10</summary>
-                        <li>
-                            <iframe src="Phobia book/Phobia book v10.pdf" title="Document preview" class="pdf-viewer">
-                            </iframe>
-                        </li>
-                    </details>
-                </ul>
-            </details>
-        <p class="blink">Awaiting user input...</p>
-      </div>
-    </section>
+    </div>
 
-  </main>
+  </section>
+
+  <script>
+
+    function loadVersion(version, note, pdfFile, button) {
+
+      const title = document.getElementById("version-title");
+      const noteBox = document.getElementById("version-note");
+      const frame = document.getElementById("pdf-frame");
+
+      document.querySelectorAll(".version-btn")
+        .forEach(btn => btn.classList.remove("active"));
+
+      button.classList.add("active");
+
+      title.textContent = "LOADING " + version.toUpperCase();
+
+      frame.src = pdfFile;
+
+      if (
+        version === "v2" ||
+        version === "v4" ||
+        version === "v6"
+      ) {
+
+        noteBox.classList.add("corrupted-note");
+
+        noteBox.innerHTML =
+          `>> FILE RECOVERY ATTEMPTED...<br>
+>> DATA INTEGRITY: 13%<br>
+>> POSSIBLE CORRUPTION DETECTED<br>
+>> DISPLAYING PARTIAL ARCHIVE`;
+
+      } else {
+
+        noteBox.classList.remove("corrupted-note");
+
+        noteBox.textContent = "> " + note;
+      }
+    }
+  </script>
+
 </body>
 
 </html>
