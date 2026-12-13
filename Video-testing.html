@@ -5,10 +5,66 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ARCHIVE_09 // RECOVERED_FILES</title>
+
     <link rel="stylesheet" href="style.css">
+
+    <style>
+        .file-metadata {
+            padding: 12px;
+            border: 1px dashed var(--dark-green);
+            background: rgba(0, 255, 0, .03);
+            line-height: 1.6;
+            margin: 15px 0;
+        }
+
+        .video-warning {
+            padding: 12px;
+            border: 1px solid #ff4444;
+            color: #ff4444;
+            background: rgba(255, 0, 0, .05);
+            margin: 15px 0;
+        }
+
+        .recovered-files {
+            margin-top: 15px;
+        }
+
+        .recovered-file {
+            display: block;
+            padding: 12px;
+            margin-bottom: 8px;
+
+            border: 1px solid var(--dark-green);
+
+            color: var(--green);
+            text-decoration: none;
+
+            transition: .2s;
+        }
+
+        .recovered-file:hover {
+            background: rgba(51, 255, 51, .08);
+            box-shadow: 0 0 8px var(--green);
+        }
+
+        .file-description {
+            padding-left: 15px;
+            color: #88ff88;
+            line-height: 1.5;
+            margin-bottom: 15px;
+        }
+
+        .terminal-log {
+            padding: 12px;
+            border-left: 2px solid var(--green);
+            line-height: 1.6;
+        }
+    </style>
+
 </head>
 
 <body>
+
     <div class="crt-overlay"></div>
 
     <header>
@@ -19,64 +75,200 @@
     <main class="terminal-grid">
 
         <aside class="file-tree">
-            <h3><a href="index.html">/ROOT/RECOVERED/</a></h3>
+
+            <h3>
+                <a href="index.html">/ROOT/RECOVERED/</a>
+            </h3>
 
             <details open>
+
                 <summary>C:\Experiments</summary>
 
                 <details open>
+
                     <summary>Experiment_01</summary>
+
                     <ul>
-                        <li>🖼 <a href="fear-book.html">Fear-Book-Compilation.pdf</a></li>
-                        <li>🖼 <a href="images-for-book.html">Self-testing</a></li>
+                        <li>
+                            🖼
+                            <a href="fear-book.html">
+                                Fear-Book-Compilation.pdf
+                            </a>
+                        </li>
+
+                        <li>
+                            🖼
+                            <a href="images-for-book.html">
+                                Self-Testing
+                            </a>
+                        </li>
                     </ul>
+
                 </details>
 
-                <details>
+                <details open>
+
                     <summary>Experiment_02</summary>
+
                     <ul>
-                        <li>🖼 <a href="Video-testing.html">Outsourced-Testing</a></li>
+
+                        <li>
+                            📹
+                            <a href="Video-testing.html">
+                                Outsourced-Testing
+                            </a>
+                        </li>
+
                     </ul>
+
                 </details>
 
                 <details>
-                    <summary class="corrupted">Experiment_03</summary>
+
+                    <summary class="corrupted">
+                        Experiment_03
+                    </summary>
+
                     <ul>
-                        <li class="corrupted"> 🖼 audio_log.wav</li>
+
+                        <li class="corrupted">
+                            ⚠ audio_log.wav
+                        </li>
+
                     </ul>
+
                 </details>
 
                 <details>
-                    <summary class="corrupted">Experiment_04</summary>
+
+                    <summary class="corrupted">
+                        Experiment_04
+                    </summary>
+
                     <ul>
-                        <li class="corrupted">🖼 subject_report.txt</li>
+
+                        <li class="corrupted">
+                            ⚠ subject_report.txt
+                        </li>
+
                     </ul>
+
                 </details>
+
             </details>
 
         </aside>
 
         <section class="viewer">
+
             <div class="viewer-header">
-                SELECT A FILE TO INSPECT
+                FILE RECOVERY CONSOLE
             </div>
 
             <div class="viewer-body">
-                > Archive recovered successfully...
+
+                > RECOVERY SESSION: A09-113<br>
+                > STORAGE DEVICE DETECTED<br>
+                > FILE SYSTEM: NTFS (PARTIAL)<br>
+                > RECOVERABLE DATA BLOCKS: 57%<br>
+                > CHECKSUM STATUS: FAILED<br><br>
+
+                > DIRECTORY INDEX RECONSTRUCTED...<br>
+                > PROJECT FOLDERS FOUND: 4<br>
+                > VIDEO FILES FOUND: 2<br>
+                > CORRUPTED FILES FOUND: 2<br>
+
+                <div class="file-metadata">
+
+                    > LOCATION: C:\Experiments\Test_Recordings\<br>
+                    > LAST ACCESS: 14/08/2009<br>
+                    > USER: ████████<br>
+                    > ARCHIVE STATUS: DEGRADED<br>
+                    > STORAGE HEALTH: CRITICAL
+
+                </div>
+
+                <div class="video-warning">
+
+                    ⚠ WARNING: RECOVERED MEDIA MAY CONTAIN DATA LOSS<br>
+                    ⚠ PLAYBACK ARTIFACTS EXPECTED<br>
+                    ⚠ CHECKSUM VALIDATION FAILED
+
+                </div>
+
+                <div class="viewer-header">
+                    RECOVERED VIDEO FILES
+                </div>
+
+                <div class="recovered-files">
+
+                    <a class="recovered-file" href="https://youtu.be/IYHgyl5-sKc" target="_blank">
+
+                        📹 BOX_TEST_SUBJECT_B01.mov
+
+                    </a>
+
+                    <div class="file-description">
+
+                        > Initial observation recording<br>
+                        > Source: CAM_03<br>
+                        > Integrity: 57%
+
+                    </div>
+
+                    <a class="recovered-file" href="https://youtu.be/KOKcUu2LzpQ" target="_blank">
+
+                        📹 SUBJECT_TRIAL_B02.mov
+
+                    </a>
+
+                    <div class="file-description">
+
+                        > Secondary test recording<br>
+                        > Source: CAM_03<br>
+                        > Integrity: 62%
+
+                    </div>
+
+                    <div class="recovered-file corrupted" style=" color: #ff4444;">
+
+                        📹 RECOVERY_FRAGMENT_004.mov
+
+                    </div>
+
+                    <div class="file-description corrupted" style=" color: #ff4444;">
+
+                        > FILE HEADER DAMAGED<br>
+                        > PLAYBACK UNAVAILABLE<br>
+                        > CHECKSUM FAILED
+
+                    </div>
+
+                </div>
+
+                <div class="terminal-log">
+
+                    > RECOVERABLE FILES INDEXED<br>
+                    > SUBJECT_REPORT.txt<br>
+                    > AUDIO_LOG_03.wav<br>
+                    > ███████████.dat<br>
+                    > ACCESS DENIED<br>
+                    > RECOVERY COMPLETE
+
+                </div>
+
                 <br>
-                > 4 directories found.
-                <br>
-                > Data integrity: 57%
-                <br><br>
-                > LAST ACCESS: 14/08/2009
-                > USER: ████████
-                > WARNING: 2 FILES FAILED CHECKSUM
-                > RECOVERY LOG ATTACHED
-                <p class="blink">Awaiting user input...</p>
+
+                <p class="blink">
+                    Awaiting user input...
+                </p>
+
             </div>
+
         </section>
 
     </main>
+
 </body>
 
 </html>
